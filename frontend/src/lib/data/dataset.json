@@ -51593,7 +51593,7 @@
       "matchId": 293,
       "teamId": 1,
       "slot": 4,
-      "heroId": 6,
+      "heroId": 93,
       "isBan": true
     },
     {
@@ -55729,7 +55729,7 @@
       "matchId": 319,
       "teamId": 6,
       "slot": 1,
-      "heroId": 75,
+      "heroId": 69,
       "isBan": true
     },
     {
@@ -58245,5 +58245,5 @@
       "isBan": true
     }
   ],
-  "generatedAt": "2026-11-03T00:25:03.623107+00:00"
+  "generatedAt": "2026-11-09T04:59:27.551462+00:00"
 }

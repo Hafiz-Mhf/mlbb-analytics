@@ -1352,7 +1352,7 @@
         |t1h1=Gatot |t1h2=Hirara |t1h3=Valentina |t1h4=Clint |t1h5=Mino
         |t2h1=Esme |t2h2=Nolan |t2h3=Eudora |t2h4=Bruno |t2h5=Atlas
         <!-- Hero bans -->
-        |t1b1=Selena |t1b2=Rafaela |t1b3=Marcel |t1b4=Atlas |t1b5=Cici
+        |t1b1=Selena |t1b2=Rafaela |t1b3=Marcel |t1b4=uranus |t1b5=Cici
         |t2b1=Freya |t2b2=Paquito |t2b3=Fanny |t2b4=Barats |t2b5=Claude
     }}
     |map2={{Map|vod=https://www.youtube.com/live/oyQJeggK3zI?si=WLAEMV9Q0b27pPsP&t=25067
@@ -1690,7 +1690,7 @@
         |t1h1=ruby |t1h2=hirara |t1h3=zetian |t1h4=obsidia |t1h5=kalea
         |t2h1=uranus |t2h2=aulus |t2h3=zhuxin |t2h4=moskov |t2h5=belerick
         <!-- Hero bans-->
-        |t1b1=moskov |t1b2=freya |t1b3=alice |t1b4=phoveus |t1b5=hylos
+        |t1b1=masha |t1b2=freya |t1b3=alice |t1b4=phoveus |t1b5=hylos
         |t2b1=carmilla |t2b2=nolan |t2b3=cici |t2b4=dyrroth |t2b5=esmeralda
     }}
     |map3={{Map|finished=skip}}
