@@ -2,7 +2,8 @@
 {{MPL Tabs|region=Malaysia|season=18|no-qual=true}}
 {{HiddenDataBox}}
 ==Format==
-* Matches will be played with {{AMC}}
+* Matches will be played with Annual Map Change.
+{{AMC}}
 {{#section:MPL/Malaysia/Season 18|PLFormat}}
 
 =={{Stage|Playoffs}}==

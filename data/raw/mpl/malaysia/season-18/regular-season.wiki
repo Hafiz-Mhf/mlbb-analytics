@@ -3,7 +3,8 @@
 {{HiddenDataBox}}
 ==Format==
 * Week 6 matches will be played with default map.
-* Rest of the matches will be played with {{AMC}}
+* Rest of the matches will be played with Annual Map Change.
+{{AMC}}
 {{#section:MPL/Malaysia/Season 18|RSFormat}}
 
 =={{Stage|Group Stage|Results}}==
