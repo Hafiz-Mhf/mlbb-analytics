@@ -8,34 +8,6 @@
 {{#section:MPL/Malaysia/Season 18|RSFormat}}
 
 =={{Stage|Group Stage|Results}}==
-<section begin="Group Stage" />
-<!--{{box|start|padding=4em}}
-{{GroupTableLeague
-|title={{Flag|my}} Regular Season|width=550px|show_g=true|show_p=true|diff=true
-|pbg1=up|pbg2=up|pbg3=stayup|pbg4=stayup|pbg5=stayup|pbg6=stayup|pbg7=down|pbg8=down
-|tiebreaker1=points|tiebreaker2=diff|tiebreaker3=h2h series|tiebreaker4=h2h games
-|win_p=1|lose_p=0
-|team1=AC Esports |bg1=	|round6bg1=down
-|team2=Bigetron MY by VIT  |round7bg2=stayup
-|team3=Invictus Gaming |round6bg3=stayup
-|team4=RRQ Tora |bg4=down
-|team5=Selangor Red Giants  |round5bg5=stayup |bg5=up
-|team6=Team Flash  |bg6=stayup
-|team7=Team Rey    |round6bg7=stayup |bg7=up
-|team8=Team Vamos |round6bg8=stayup
-|roundtitle=Week
-|round1edate=August 16, 2026 - 23:59 {{abbr/MYT}}
-|round2edate=August 23, 2026 - 23:59 {{abbr/MYT}}
-|round3edate=August 30, 2026 - 23:59 {{abbr/MYT}}
-|round4edate=September 6, 2026 - 23:59 {{abbr/MYT}}
-|round5edate=September 13, 2026 - 23:59 {{abbr/MYT}}
-|round6edate=September 20, 2026 - 23:59 {{abbr/MYT}}
-|round7edate=October 11, 2026 - 23:59 {{abbr/MYT}}
-|edate=October 18, 2026 - 23:59 {{abbr/MYT}}
-|exclusive=false
-|tournament=MPL/Malaysia/Season 18/Regular Season
-}}-->
-
 {{box|start}}
 {{GroupStandings
 |tiebreakers={{Json|points|gamediff|h2hlegacy.matchwins|h2hlegacy.gamescore}}
@@ -76,7 +48,6 @@
 |tournament=MPL/Malaysia/Season 18/Regular Season
 }}
 {{box|end}}
-<section end="Group Stage" />
 
 ==Detailed Results==
 <big>'''[[Special:RunQuery/Draft Generator|Click here to access the Draft Input generator]]'''</big>
